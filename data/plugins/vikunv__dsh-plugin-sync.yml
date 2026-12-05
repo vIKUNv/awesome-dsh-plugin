@@ -1,0 +1,6 @@
+url: https://github.com/vIKUNv/dsh-plugin-sync
+name: vIKUNv/dsh-plugin-sync
+category: tools
+description:
+  en: Hands the dsh-yushe save between two machines on demand — packs it into a sha256-verified archive in a shared transit folder, starts Syncthing only while you ask it to, and restores with an automatic backup, refusing archives older than the local data.
+  zh: 在两台机器之间按需交接 dsh-yushe 存档：打包成带 sha256 校验的归档放进共享中转盘，只在你点连接时启动 Syncthing，恢复前自动备份，并拒绝比本机数据更旧的包。
